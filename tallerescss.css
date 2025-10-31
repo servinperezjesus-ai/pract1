@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #f4fbf9;
+    color: #022c43;
+}
+
+/* Encabezado */
+.encabezado {
+    background: linear-gradient(to right, #00a676, #006494);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.encabezado h1 {
+    font-size: 2.3rem;
+}
+
+.encabezado p {
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+/* Menú */
+.menu {
+    background-color: #022c43;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #00a676;
+}
+
+/* Contenido */
+.contenido {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    color: #006494;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Talleres */
+.talleres {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.taller {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.taller:hover {
+    transform: translateY(-5px);
+}
+
+.taller img {
+    width: 40%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.taller .texto {
+    padding: 20px;
+    width: 60%;
+}
+
+.taller h3 {
+    color: #00a676;
+    margin-bottom: 10px;
+}
+
+.taller p {
+    font-size: 1rem;
+}
+
+/* Pie */
+.pie {
+    background-color: #022c43;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .taller {
+        flex-direction: column;
+    }
+
+    .taller img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .taller .texto {
+        width: 100%;
+        text-align: center;
+    }
+
+    .encabezado h1 {
+        font-size: 1.8rem;
+    }
+}

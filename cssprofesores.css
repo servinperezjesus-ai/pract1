@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #e6f4f1;
+    color: #022c43;
+}
+
+/* Encabezado */
+.encabezado {
+    background: linear-gradient(to right, #00916e, #0072bb);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.encabezado h1 {
+    font-size: 2.3rem;
+}
+
+.encabezado p {
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+/* Menú */
+.menu {
+    background-color: #022c43;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #00a676;
+}
+
+/* Contenido */
+.contenido {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    color: #006494;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Tarjetas de docentes */
+.docentes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 220px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.tarjeta h3 {
+    color: #00916e;
+    font-size: 1.2rem;
+}
+
+.tarjeta p {
+    margin: 5px 0;
+}
+
+.tarjeta .descripcion {
+    font-size: 0.95rem;
+    color: #022c43;
+    line-height: 1.5;
+}
+
+/* Pie */
+.pie {
+    background-color: #022c43;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tarjeta {
+        width: 90%;
+    }
+
+    .encabezado h1 {
+        font-size: 1.9rem;
+    }
+}
